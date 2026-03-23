@@ -1,0 +1,147 @@
+.wrap {
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.form-table th {
+    width: 200px;
+}
+
+.form-table td {
+    padding: 15px 10px;
+}
+
+.form-table input[type="text"],
+.form-table input[type="email"],
+.form-table textarea {
+    width: 100%;
+    max-width: 400px;
+}
+
+.ppg-shortcode-info {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: #fff;
+    border-left: 4px solid #46b450;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.ppg-shortcode-info code {
+    display: inline-block;
+    padding: 5px 10px;
+    background: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+.ppg-developer-info {
+    margin-top: 3rem;
+    padding: 2rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #e9ecef;
+}
+
+.ppg-developer-info h3 {
+    color: #2c3e50;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.ppg-developer-info p {
+    color: #666;
+    margin: 0.5rem 0;
+    font-size: 14px;
+}
+
+.ppg-developer-info a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.ppg-developer-info a:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+.updated {
+    margin: 1rem 0;
+    padding: 1px 12px;
+    background: #fff;
+    border-left: 4px solid #46b450;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.description {
+    color: #666;
+    font-style: italic;
+    margin: 5px 0 0;
+}
+
+.ppg-device-permissions {
+    margin-top: 2rem;
+}
+
+.ppg-device-permissions h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.ppg-device-permissions .ppg-subtitle {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.ppg-device-permissions .ppg-checkbox-group {
+    margin-top: 1rem;
+}
+
+.ppg-section-title {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.ppg-note {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.ppg-permissions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.ppg-permission-item {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 0.5rem;
+    transition: background-color 0.2s;
+    border-radius: 4px;
+}
+
+.ppg-permission-item:hover {
+    background-color: #f0f0f0;
+}
+
+.ppg-permission-item input[type="radio"] {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.ppg-permission-label {
+    font-size: 1rem;
+    color: #333;
+    cursor: pointer;
+}

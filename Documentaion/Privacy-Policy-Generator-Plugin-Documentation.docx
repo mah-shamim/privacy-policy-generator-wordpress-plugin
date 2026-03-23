@@ -1,0 +1,47 @@
+Privacy Policy Generator Plugin Documentation
+
+---
+
+**Description**
+The Privacy Policy Generator plugin for WordPress enables website and app owners to easily create comprehensive privacy policies through a user-friendly, multi-step form. Designed for flexibility and compliance, it helps ensure your site or app meets privacy requirements without legal expertise.
+
+---
+
+**Features**
+- Multi-step privacy policy generator form for websites and apps
+- Admin settings page with:
+  - Website Name and Website Link fields
+  - Option to display attribution in generated policies
+- Dynamic policy templates tailored to user input
+- Device permissions and data collection customization (for apps)
+- Validation and navigation logic for a smooth user experience
+- Download or copy generated policies
+- User guide and developer support information
+
+---
+
+**Installation**
+1. Download the plugin ZIP file from your source (WordPress.org, developer, or custom package).
+2. In your WordPress Dashboard, go to Plugins → Add New → Upload Plugin.
+3. Select the ZIP file and click **Install Now**.
+4. Click **Activate** after installation.
+5. Access the admin panel via **Dashboard > Privacy Generator** to configure settings.
+
+---
+
+**Version**
+- Plugin Version: 1.0.0
+- Author: MD ARIFUL HAQUE – HAQUE IT SOLUTION
+- Last Updated: April 15, 2025
+
+---
+
+**Support**
+- For user questions, contact your website administrator.
+- For technical/plugin support or customization, contact the developer:
+  - Email: mah.shamim@gmail.com
+  - Developer: HAQUE IT SOLUTION
+
+---
+
+Thank you for using the Privacy Policy Generator Plugin!
